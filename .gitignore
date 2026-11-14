@@ -1,0 +1,7 @@
+CLAUDE.md
+AGENTS.md
+.claude/
+.codex/
+*.plan.md
+.DS_Store
+Thumbs.db
